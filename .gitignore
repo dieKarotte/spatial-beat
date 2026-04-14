@@ -1,0 +1,15 @@
+# 模型权重/检查点
+checkpoints
+pretrain_ckpt
+*.pt
+*.pth
+*.h5
+
+# 大文件
+Spatial-AST
+2212.09058
+
+# 杂项
+.claude
+.codex
+__pycache__
